@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{min-height:100vh;background:radial-gradient(circle at 50% 20%,#4a1d5e,#170a2e 55%,#07040f) fixed;color:#fff3f7;font:500 16px/1.7 Quicksand,sans-serif;text-align:center;overflow-x:hidden;transition:.8s}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;min-height:100vh;max-width:430px;margin:auto;padding:36vh 20px 40px;display:flex;flex-direction:column;align-items:center;gap:16px}
+h1{font:400 2.9rem/1.2 'Great Vibes',cursive;color:#ffd9a0;text-shadow:0 0 20px #ff8fb1}
+.card{width:100%;background:#ffffff14;border:1px solid #ffffff33;border-radius:24px;padding:20px;backdrop-filter:blur(6px);min-height:90px}
+main>*{animation:in .9s ease both}
+@keyframes in{from{opacity:0;transform:translateY(30px) scale(.9);filter:blur(8px)}}
+button{font:700 1rem Quicksand,sans-serif;border:0;border-radius:40px;padding:13px 28px;color:#2a0c30;background:linear-gradient(90deg,#ffd9a0,#ff8fb1);box-shadow:0 0 24px #ff8fb188;cursor:pointer;user-select:none;touch-action:none}
+button:active{transform:scale(.93)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%}
+.grid button{font-size:2.3rem;padding:14px 0;border-radius:22px;background:#ffffff14;color:#fff}
+.grid button.on{background:#ff8fb155;box-shadow:0 0 30px #ff8fb1}
+#bar{width:220px;height:8px;border-radius:9px;background:#ffffff22;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:#ffd9a0}
